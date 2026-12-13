@@ -74,7 +74,7 @@ https://creditwiseloanprediction-4mflwpynxhsgt5gj48pwpp.streamlit.app/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Firangi-Shashidhar/CreditWise_Loan_Prediction.git
 ```
 
 ### 2. Navigate to the project folder
