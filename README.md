@@ -69,6 +69,23 @@ Try the deployed application:
 
 https://creditwiseloanprediction-4mflwpynxhsgt5gj48pwpp.streamlit.app/
 
+## 📸 Application Screenshots
+
+### 1. Application Homepage
+![CreditWise Homepage](creditwise_homepage.png)
+
+### 2. Applicant Information
+![Applicant Information](creditwise_applicant_information.png)
+
+### 3. Employment & Personal Information
+![Personal Information](creditwise_personal_information.png)
+
+### 4. Loan Prediction Result
+![Prediction Result](creditwise_prediction_result.png)
+
+### 5. Model Performance
+![Model Performance](creditwise_model_performance.png)
+
 ## 💻 Run the Project Locally
 
 ### 1. Clone the repository
